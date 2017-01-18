@@ -2,7 +2,7 @@
 GNU Radio support for Pothos
 =======================================================
 
-.. contents:: This project hosts a special branch of GNU Radio with bindings for Pothos.
+.. contents:: This project builds Pothos bindings for GNU Radio blocks.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/gr-pothos/images/gr_support_screencap.png
 
