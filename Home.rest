@@ -7,8 +7,12 @@ GNU Radio support for Pothos
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/gr-pothos/images/gr_support_screencap.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
-Features
+Introduction
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+-----------------------------------------
+Features
+-----------------------------------------
 
 Pothos features can complement and enhance the GNU Radio experience:
 
@@ -43,7 +47,7 @@ and interfacing directly with inputs, outputs, buffers, tags, and messages.
 2) The gr-pothos project scans headers and GRC xml files
 which it uses to generate Pothos block wrappers for GNU Radio.
 After installing GNU Radio and various out-of-tree projects,
-the user simply invokes gr-pothos to update the Pothos block wrappers.
+the user simply rebuilds gr-pothos to update the Pothos block wrappers.
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
 Installation
@@ -80,7 +84,7 @@ Also, make sure to configure GNU Radio with GRC support as gr-pothos requires th
 Generate block wrappers
 -----------------------------------------
 
-We are going to build the GrPothosBlock wrapper and generate Pothos block wrappers for the installed GNU Radio blocks.
+We are going to build the GrPothosBlock adapter and generate Pothos block wrappers for the installed GNU Radio blocks.
 After this step, you can use GNU Radio blocks within the Pothos framework.
 The gr-pothos component is a CMake project that scans the GNU Radio installation, and generates Pothos block wrappers.
 This step should be re-run after making changes to the GNU Radio installation (including out-of-tree projects).
