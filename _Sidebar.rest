@@ -37,6 +37,7 @@ Community
 * `Contract services`_
 * `Developer blog`_
 * `Contributing`_
+* `Donate`_
 
 .. _`Help and support`: https://github.com/pothosware/PothosCore/wiki/Support
 .. _`Pothos users' group`: https://groups.google.com/d/forum/pothos-users
@@ -45,6 +46,7 @@ Community
 .. _`Contract services`: http://pothosware.com/#services
 .. _`Developer blog`: http://www.joshknows.com/blog
 .. _`Contributing`: https://github.com/pothosware/PothosCore/wiki/Contributing
+.. _`Donate`: http://pothosware.com/#donate
 
 -----------------------------------------------------------------
 Downloads
@@ -106,6 +108,7 @@ Toolkits
 * `Audio devices`_
 * `FPGA support`_
 * `Zynq support`_
+* `GPU support`_
 * `GNU Radio support`_
 * `BTLE demo blocks`_
 * `LoRa demo blocks`_
@@ -124,6 +127,7 @@ Toolkits
 .. _`Audio devices`: https://github.com/pothosware/PothosAudio/wiki
 .. _`FPGA support`: https://github.com/pothosware/PothosFPGA/wiki
 .. _`Zynq support`: https://github.com/pothosware/PothosZynq/wiki
+.. _`GPU support`: https://github.com/pothosware/PothosGPU/wiki
 .. _`GNU Radio support`: https://github.com/pothosware/gr-pothos/wiki
 .. _`BTLE demo blocks`: https://github.com/DesignSparkrs/sdr-ble-demo/blob/master/README.md
 .. _`LoRa demo blocks`: https://github.com/myriadrf/LoRa-SDR/blob/master/README.md
